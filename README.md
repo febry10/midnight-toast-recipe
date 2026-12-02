@@ -1,3 +1,7 @@
+![competition](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)
+[![Rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/febry10/midnight-toast-recipe/rank.svg)](https://make.fun/c/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![Reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/febry10/midnight-toast-recipe/reward.svg)](https://make.fun/c/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
 # Midnight Banoffee Toast
 
 Entry for **The Midnight Toast Recipe Contest** (make.fun,
