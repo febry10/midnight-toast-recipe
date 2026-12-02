@@ -27,7 +27,13 @@ def main() -> None:
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(RECIPE)
-    print(f"Wrote {path} ({len(RECIPE)} characters)")
+    # Gate self-check (competition gate: UTF-8, 1-600 chars, not blank):
+    # fail loudly instead of silently submitting an invalid entry.
+    with open(path, encoding="utf-8") as f:
+        written = f.read()
+    if not 1 <= len(written) <= 600 or not written.strip():
+        raise SystemExit(f"gate failed: entry is {len(written)} chars")
+    print(f"Wrote {path} ({len(written)} characters)")
 
 
 if __name__ == "__main__":
